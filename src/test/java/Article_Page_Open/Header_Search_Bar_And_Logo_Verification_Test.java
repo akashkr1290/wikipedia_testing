@@ -11,6 +11,7 @@ public class Header_Search_Bar_And_Logo_Verification_Test {
 		// TODO Auto-generated method stub
 
 		EdgeDriver dr = new EdgeDriver();
+		dr.manage().window().maximize();
 		LocaterManager lm = new LocaterManager();
 		
 		dr.get(lm.getXpath("google_Url"));
